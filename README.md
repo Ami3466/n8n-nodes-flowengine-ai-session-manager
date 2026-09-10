@@ -2,6 +2,15 @@
 
 > **The Missing Link for AI Agent Setup in n8n**
 
+## Quick start
+
+In n8n: **Settings → Community Nodes → Install**, then paste:
+
+```
+n8n-nodes-flowengine-session-id
+```
+
+
 This n8n community node eliminates the friction of setting up Session IDs for AI Agents with Memory. No more custom Code nodes. No more complex expressions. Just drag, drop, and connect.
 
 ## The Problems This Solves
